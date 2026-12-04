@@ -502,7 +502,7 @@
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/errata/</loc>
@@ -510,7 +510,11 @@
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/about/</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://notes.praneeth-suresh-s.workers.dev/about/research/</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/notes/</loc>
@@ -518,11 +522,19 @@
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/projects/</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://notes.praneeth-suresh-s.workers.dev/projects/policy-trace-lab/</loc>
+    <lastmod>2026-11-28</lastmod>
+  </url>
+  <url>
+    <loc>https://notes.praneeth-suresh-s.workers.dev/projects/frag-tax/</loc>
+    <lastmod>2026-11-28</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/projects/beryl/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/projects/notes/</loc>
@@ -534,86 +546,62 @@
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/projects/ai-society-corpus/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/</loc>
-    <lastmod>2026-10-31</lastmod>
-  </url>
-  <url>
-    <loc>https://notes.praneeth-suresh-s.workers.dev/blog/a-research-program-for-inspectable-ml/</loc>
-    <lastmod>2026-07-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/tracing-the-mental-models-of-deep-learning-lessons-from-foundational-papers/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/peeking-inside-the-black-box/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/more-on-interpretability/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/from-alchemy-to-science/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/approaching-the-frontiers/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/the-era-we-live-in/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/what-exactly-are-we-doing/</loc>
-    <lastmod>2026-06-04</lastmod>
-  </url>
-  <url>
-    <loc>https://notes.praneeth-suresh-s.workers.dev/blog/engineering-discipline-for-agentic-coding/</loc>
-    <lastmod>2026-07-01</lastmod>
-  </url>
-  <url>
-    <loc>https://notes.praneeth-suresh-s.workers.dev/blog/forecasting-the-limit-order-book/</loc>
-    <lastmod>2026-07-01</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/unic-launching-off/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/putting-users-first-rewrote-our-code/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/best-case-worst-case/</loc>
-    <lastmod>2026-06-04</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/how-to-turn-any-big-idea-into-real-impact/</loc>
-    <lastmod>2026-06-04</lastmod>
-  </url>
-  <url>
-    <loc>https://notes.praneeth-suresh-s.workers.dev/blog/beryl-01-why-agents-md-isnt-enough/</loc>
-    <lastmod>2026-07-10</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://notes.praneeth-suresh-s.workers.dev/blog/how-to-win-a-hackathon/</loc>
     <lastmod>2026-07-17</lastmod>
   </url>
   <url>
-    <loc>https://notes.praneeth-suresh-s.workers.dev/blog/beryl-02-what-i-built/</loc>
-    <lastmod>2026-07-10</lastmod>
-  </url>
-  <url>
-    <loc>https://notes.praneeth-suresh-s.workers.dev/blog/beryl-03-building-in-public-week-1/</loc>
-    <lastmod>2026-07-10</lastmod>
-  </url>
-  <url>
-    <loc>https://notes.praneeth-suresh-s.workers.dev/blog/np-completeness-formal-definition-proof-sketches-and-reductions/</loc>
-    <lastmod>2026-09-30</lastmod>
+    <loc>https://notes.praneeth-suresh-s.workers.dev/blog/what-went-wrong/</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
 </urlset>

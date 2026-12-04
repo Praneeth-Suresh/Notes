@@ -127,6 +127,7 @@ h4 { font-size: var(--t-minor); line-height: 1.3; font-weight: 600; }
 h5, h6 { font-size: var(--t-body); line-height: 1.5; font-weight: 600; }
 .page-intro, .section-intro, .muted { color: var(--ink-2); }
 .page-intro { margin: 0; }
+.blog-intro-image { display: block; max-width: 100%; height: auto; margin: 1.5rem 0 0; border-radius: 4px; }
 .plain-list { list-style: none; padding: 0; margin: 1rem 0; }
 .plain-list > li { padding: .75rem 0; border-bottom: 1px solid var(--rule); }
 .plain-list p { margin: .25rem 0 0; color: var(--ink-2); }

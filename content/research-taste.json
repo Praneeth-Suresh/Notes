@@ -40,10 +40,6 @@
       "wouldChangeMyView": "Evidence that frozen-model probes routinely disagree with causal interventions on the same model, or that they add nothing over held-out accuracy when choosing between models.",
       "links": [
         {
-          "label": "A research program for inspectable ML",
-          "href": "/blog/a-research-program-for-inspectable-ml/"
-        },
-        {
           "label": "Hewitt and Liang, Designing and Interpreting Probes with Control Tasks",
           "href": "https://arxiv.org/abs/1909.03368"
         }
@@ -76,10 +72,6 @@
         {
           "label": "George Cybenko, Approximation by Superpositions of a Sigmoidal Function",
           "href": "https://doi.org/10.1007/BF02551274"
-        },
-        {
-          "label": "Essay: The mental models of deep learning",
-          "href": "/blog/tracing-the-mental-models-of-deep-learning-lessons-from-foundational-papers/"
         }
       ]
     },

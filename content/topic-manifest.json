@@ -115,10 +115,6 @@
             {
               "title": "The Traveling Salesperson Problem",
               "href": "/topics/algorithms/the-traveling-salesperson-problem-tsp/"
-            },
-            {
-              "title": "NP-Completeness Essay",
-              "href": "/blog/np-completeness-formal-definition-proof-sketches-and-reductions/"
             }
           ]
         }

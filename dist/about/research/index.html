@@ -3,134 +3,67 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Week 1 of Building Beryl in Public: What People Told Me — Praneeth Suresh</title>
+    <title>Research · About — Praneeth Suresh</title>
 
-    <meta name="description" content="What the first feedback cycle exposed in week one: strictness tradeoffs, false positives, and direction for future iterations." />
-    <link rel="canonical" href="https://notes.praneeth-suresh-s.workers.dev/blog/beryl-03-building-in-public-week-1/" />
-    <meta property="og:title" content="Week 1 of Building Beryl in Public: What People Told Me · Writing · Praneeth Suresh" />
-    <meta property="og:description" content="The check surfaced real mismatch cases, and this week shaped the first iteration around realistic review boundaries and feedback loops." />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://notes.praneeth-suresh-s.workers.dev/blog/beryl-03-building-in-public-week-1/" />
+    <meta name="description" content="Praneeth Suresh&#39;s research on generative robot policies and coding-agent security, with open questions and recommended papers." />
+    <link rel="canonical" href="https://notes.praneeth-suresh-s.workers.dev/about/research/" />
+    <meta property="og:title" content="Research — Praneeth Suresh" />
+    <meta property="og:description" content="Praneeth Suresh&#39;s research on generative robot policies and coding-agent security, with open questions and recommended papers." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://notes.praneeth-suresh-s.workers.dev/about/research/" />
     <meta property="og:site_name" content="Praneeth Suresh" />
     <meta property="og:image" content="https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg" />
     <meta property="og:image:type" content="image/svg+xml" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="Week 1 of Building Beryl in Public: What People Told Me · Writing · Praneeth Suresh preview from Praneeth Suresh." />
+    <meta property="og:image:alt" content="Research · About preview from Praneeth Suresh." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Week 1 of Building Beryl in Public: What People Told Me · Writing · Praneeth Suresh" />
-    <meta name="twitter:description" content="The check surfaced real mismatch cases, and this week shaped the first iteration around realistic review boundaries and feedback loops." />
+    <meta name="twitter:title" content="Research — Praneeth Suresh" />
+    <meta name="twitter:description" content="Praneeth Suresh&#39;s research on generative robot policies and coding-agent security, with open questions and recommended papers." />
     <meta name="twitter:image" content="https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg" />
-    <meta name="twitter:image:alt" content="Week 1 of Building Beryl in Public: What People Told Me · Writing · Praneeth Suresh preview from Praneeth Suresh." />
+    <meta name="twitter:image:alt" content="Research · About preview from Praneeth Suresh." />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://notes.praneeth-suresh-s.workers.dev/#person","name":"Praneeth Suresh","url":"https://notes.praneeth-suresh-s.workers.dev/about/","sameAs":["https://github.com/Praneeth-Suresh","https://www.linkedin.com/in/praneeth-suresh-a114aa250/"],"jobTitle":"ML engineer and computer science student","knowsAbout":["AI research","Algorithms","Computer science","Software engineering","Agent reliability"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://notes.praneeth-suresh-s.workers.dev/#organization","name":"Praneeth Suresh","url":"https://notes.praneeth-suresh-s.workers.dev/","logo":"https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg","founder":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#person"},"sameAs":["https://github.com/Praneeth-Suresh","https://www.linkedin.com/in/praneeth-suresh-a114aa250/"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://notes.praneeth-suresh-s.workers.dev/#website","name":"Praneeth Suresh","url":"https://notes.praneeth-suresh-s.workers.dev/","inLanguage":"en","publisher":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#organization"},"author":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#person"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://notes.praneeth-suresh-s.workers.dev/notes/?q={search_term_string}#search"},"query-input":"required name=search_term_string"}}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://notes.praneeth-suresh-s.workers.dev/blog/beryl-03-building-in-public-week-1/#webpage","url":"https://notes.praneeth-suresh-s.workers.dev/blog/beryl-03-building-in-public-week-1/","name":"Week 1 of Building Beryl in Public: What People Told Me · Writing · Praneeth Suresh","description":"What the first feedback cycle exposed in week one: strictness tradeoffs, false positives, and direction for future iterations.","inLanguage":"en","isPartOf":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg"}}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://notes.praneeth-suresh-s.workers.dev/blog/beryl-03-building-in-public-week-1/#blogposting","headline":"Week 1 of Building Beryl in Public: What People Told Me","description":"What the first feedback cycle exposed in week one: strictness tradeoffs, false positives, and direction for future iterations.","image":"https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg","author":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#person"},"publisher":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#organization"},"isPartOf":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#website"},"mainEntityOfPage":{"@id":"https://notes.praneeth-suresh-s.workers.dev/blog/beryl-03-building-in-public-week-1/#webpage"},"url":"https://notes.praneeth-suresh-s.workers.dev/blog/beryl-03-building-in-public-week-1/","datePublished":"2026-07-10","dateModified":"2026-07-10","keywords":"feedback, agent governance, open build"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://notes.praneeth-suresh-s.workers.dev/about/research/#webpage","url":"https://notes.praneeth-suresh-s.workers.dev/about/research/","name":"Research · About","description":"Praneeth Suresh's research on generative robot policies and coding-agent security, with open questions and recommended papers.","inLanguage":"en","isPartOf":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg"}}</script>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ctext y='14' font-size='14'%3ECS%3C/text%3E%3C/svg%3E" />
     <link rel="alternate" type="application/rss+xml" title="Praneeth Suresh RSS" href="/feed.xml" />
     <link rel="preload" href="/assets/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin />
     <script>try{const t=localStorage.getItem("notes-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
     <link rel="stylesheet" href="/assets/site.css" />
   </head>
-  <body class="blog-page blog-post-page" data-analytics-event="page_view">
+  <body class="about-page research-page" data-analytics-event="page_view">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="layout">
       <header class="site-header">
       <div class="site-header-primary">
         <a class="brand-link" href="/" aria-label="Praneeth Suresh home">Praneeth Suresh</a>
-        <nav class="site-links site-links-desktop" aria-label="Primary navigation"><a href="/notes/">Notes</a><a href="/projects/">Projects</a><a href="/blog/" aria-current="page">Writing</a><a href="/about/">About</a></nav>
+        <nav class="site-links site-links-desktop" aria-label="Primary navigation"><a href="/notes/">Notes</a><a href="/projects/">Projects</a><a href="/blog/">Writing</a><a href="/about/" aria-current="page">About</a></nav>
         <a class="site-search-link" href="/notes/#search" aria-label="Search (Control K or Command K)" aria-haspopup="dialog" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>Search</span><kbd aria-hidden="true">⌘K</kbd></a>
         <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark mode" title="Switch light or dark mode" hidden><svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 15.2A8.5 8.5 0 0 1 8.8 3.5a8.5 8.5 0 1 0 11.7 11.7Z"/></svg></button>
         <details class="mobile-menu">
           <summary>Menu</summary>
-          <nav aria-label="Mobile navigation"><a href="/notes/">Notes</a><a href="/projects/">Projects</a><a href="/blog/" aria-current="page">Writing</a><a href="/about/">About</a></nav>
+          <nav aria-label="Mobile navigation"><a href="/notes/">Notes</a><a href="/projects/">Projects</a><a href="/blog/">Writing</a><a href="/about/" aria-current="page">About</a></nav>
         </details>
       </div>
     </header>
       <main id="main-content" tabindex="-1">
       
-    <div class="blog-reading-panel">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/blog/">Writing</a></li><li aria-current="page">Week 1 of Building Beryl in Public: What People Told Me</li></ol></nav>
-      <header class="blog-post-header">
-        <p class="blog-post-kicker"><a href="/blog/#topic-beryl-in-public">Beryl in Public</a> <span>· Chapter 02</span></p>
-        <h1>Week 1 of Building Beryl in Public: What People Told Me</h1>
-        <dl class="post-properties">
-          <div><dt>Published</dt><dd><time datetime="2026-07-10">2026-07-10</time></dd></div>
-          
-        </dl>
-        <div class="blog-post-meta-actions">
-          <div class="topic-labels blog-topic-links" aria-label="Post topics"><a class="topic-label topic-label-default" href="/blog/?topic=feedback#blog-posts">feedback</a><a class="topic-label topic-label-default" href="/blog/?topic=agent%20governance#blog-posts">agent governance</a><a class="topic-label topic-label-default" href="/blog/?topic=open%20build#blog-posts">open build</a></div>
-          <button class="blog-share-button" type="button" data-share-url="https://notes.praneeth-suresh-s.workers.dev/blog/beryl-03-building-in-public-week-1/" data-analytics-event="copy_share_link_click">Copy link</button>
-          <span class="copy-status" aria-live="polite" data-share-status></span>
-        </div>
-      </header>
-      <article class="blog-article"><p><em>A project is a claim. A build log is the answer key.</em></p>
-<p><img src="/blog/images/beryl-03-building-in-public-week-1.webp" alt="A whiteboard sketch with sticky notes and comments" width="1024" height="1024" loading="lazy" decoding="async"></p>
-<p>This week is over.<br>That is exactly the point.</p>
-<p>I wanted this post to read like a memo that actually changes.<br>So here is the unstyled version of what happened.</p>
-<h2 id="what-i-shipped-and-what-broke" data-source-heading-level="2">What I shipped and what broke</h2>
-<p>I shipped a strict check early and called it done too soon.</p>
-<p>One person reported a false positive case.<br>The check had flagged behavior that should have passed.</p>
-<p>Could I have ignored it and marked &quot;not our problem yet&quot;?<br>No, because that false positive was doing exactly the job the project was supposed to do:
-surfacing mismatches early.</p>
-<p>I edited the boundary and kept moving.</p>
-<p>That felt a little uncomfortable, and that was good feedback.</p>
-<h2 id="what-i-changed-this-week" data-source-heading-level="2">What I changed this week</h2>
-<ul>
-<li>Added a short section in the docs that explains where strictness is intentional.</li>
-<li>Kept the rule format as text files and still reviewable in PRs.</li>
-<li>Made the check output more readable so the failure path is obvious.</li>
-<li>Kept one thing unchanged: it is still deterministic.</li>
-</ul>
-<h2 id="the-open-question-that-changed-the-project-direction" data-source-heading-level="2">The open question that changed the project direction</h2>
-<p>I asked people whether this should be built first for:</p>
-<ul>
-<li>maintainers reviewing AI-assisted PRs in a single repo, or</li>
-<li>teams running agents across many repos with mixed styles.</li>
-</ul>
-<p>The split was real.<br>Most comments landed near both.<br>For now I am still prioritising the first one and writing around that.</p>
-<h2 id="what-s-next" data-source-heading-level="2">What’s next</h2>
-<p>I am not calling this complete.</p>
-<p>I am testing these edges:</p>
-<ol>
-<li>where strict checks feel too brittle,</li>
-<li>how to make failure triage clearer,</li>
-<li>what the default boundary should look like on small personal repos.</li>
-</ol>
-<p>If you used this or tried a draft version, I want your input.</p>
-<p>Ask me for:</p>
-<ul>
-<li>the one flag you want to enforce first,</li>
-<li>the first case you think should skip with a warning,</li>
-<li>the one hard line where the check should stay strict and never loosen.</li>
-</ul>
-<p>If you are interested, I’m also happy to share a practical install pack for your first test repo.</p>
-</article>
-      <p class="blog-correction-note">Corrections and clarifications for this post are tracked through the <a href="/errata/">errata page</a>.</p>
-      <nav class="blog-post-nav" aria-label="Writing by date"><a href="/blog/how-to-win-a-hackathon/"><span>Newer</span><br>How to Win a Hackathon</a><a href="/blog/beryl-02-what-i-built/"><span>Older</span><br>What Beryl Actually Does (and What It Deliberately Doesn&#39;t)</a></nav>
-      <a class="blog-back" href="/blog/">&larr; All writing</a>
-    </div>
-    <script>
-      (() => {
-        const button = document.querySelector("[data-share-url]");
-        if (!button) {
-          return;
-        }
-        const status = document.querySelector("[data-share-status]");
-        button.addEventListener("click", async () => {
-          const shareUrl = button.dataset.shareUrl || window.location.href;
-          try {
-            if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error("Clipboard unavailable");
-            await navigator.clipboard.writeText(shareUrl);
-            status.textContent = "Link copied.";
-          } catch (error) {
-            status.textContent = "Copy failed. Copy the address from your browser.";
-          }
-        });
-      })();
-    </script>
-  
+    <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/about/">About</a></li><li aria-current="page">Research</li></ol></nav>
+    <header class="page-header">
+      <h1 id="research-title">Research</h1>
+      <p class="page-intro">I want to build AI that models the physical world, not only language. This page describes my current research, the study I recently finished, the questions I want to answer next, and the papers I recommend.</p>
+    </header>
+    <section class="about-section" aria-labelledby="research-current-title"><h2 id="research-current-title">Generative robot policies <span class="about-tag">Current</span></h2>
+      <p>My current research asks how a robot can adapt to unfamiliar objects and situations without retraining its base policy. I work with generative policies, which learn to produce robot actions from demonstrations using diffusion or flow matching. One way to adapt them is inference-time guidance, which steers a pretrained policy with an extra signal, such as a penalty for moving close to an obstacle, while its weights stay fixed.</p>
+      <p>I am narrowing this into a specific research question. The experiments run on the Push-T and Robomimic simulation benchmarks, in a research codebase I share with collaborators. So far I have written the experiment runners, set up Robomimic, and built <a href="/projects/policy-trace-lab/">Policy Trace Lab</a> to compare policy variants fairly. I have no results to report yet.</p>
+    </section>
+    <section class="about-section" aria-labelledby="research-cp3106-title"><h2 id="research-cp3106-title">When do coding agents write code that works but is insecure? <span class="about-tag">Completed, November 2026</span></h2>
+      <p>For my CP3106 independent research at NUS, I studied changes by coding agents that pass every required test but add a security defect, such as a hard-coded secret. I built a harness that runs a coding agent in a sandbox on fixed versions of Flask, inih, and escape-html. The harness runs each project's tests, scans the changed code with static analysers, and confirms each finding with a separate check. Over about 1,200 trials, I compared eleven ways of wording the same task to see which wording produced the most insecure code.</p>
+      <p>The result was null. On the one task that produced enough failures to compare, no wording stood out. The trials did show one recurring weakness: applications that fall back to a fixed default secret unless someone sets their own. The report is not public.</p>
+    </section>
+    <section class="about-section" aria-labelledby="research-questions-title"><h2 id="research-questions-title">Open questions</h2><p>Each question below says why it matters to me and what evidence would change my view.</p><details class="research-question" id="question-1"><summary>How can a robot adapt to unfamiliar objects and situations without retraining its base policy?</summary><div><p><strong>Why it matters to me:</strong> I want to work on AI beyond language modelling, on models of the physical world. Generative policies trained by diffusion or flow matching can be steered at inference time by a guidance signal, such as a cost for getting close to an obstacle, without changing their weights. If that steering is reliable, a robot could handle a new object or obstacle without new demonstrations or retraining.</p><p><strong>What would change my view:</strong> Evidence that guidance mostly lowers task success compared with a short fine-tune on the new situation, or that it only works when the new object or obstacle is close to what the policy saw in training.</p><ul class="research-sources"><li><a href="https://github.com/Praneeth-Suresh/robot-policy">robot-policy repository</a></li><li><a href="https://arxiv.org/abs/2303.04137">Chi et al., Diffusion Policy</a></li><li><a href="https://arxiv.org/abs/2505.21851">Jiang, Ancha et al., Streaming Flow Policy</a></li></ul></div></details><details class="research-question" id="question-2"><summary>Which parts of a coding agent&#39;s setup make passing but insecure code more likely?</summary><div><p><strong>Why it matters to me:</strong> In my CP3106 study, prompt wording alone did not separate failure rates at about 20 trials per condition. The model, the harness, and the available tools are still untested, and they are what teams actually change.</p><p><strong>What would change my view:</strong> If much larger trial budgets still show no differences between setups, insecure-but-passing code is better treated as a base rate of the model than as something the environment controls.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/2108.09293">Pearce et al., Asleep at the Keyboard?</a></li><li><a href="https://arxiv.org/abs/2407.01502">Kapoor et al., AI Agents That Matter</a></li></ul></div></details><details class="research-question" id="question-3"><summary>Can interpretability become a cheap, standard part of model evaluation instead of a research project per model?</summary><div><p><strong>Why it matters to me:</strong> My position essay argues that explanation methods are rarely used in real evaluation because they are too costly and not meaningful enough. Probing and representation analysis on frozen models are the most promising candidates because they do not change the model being explained.</p><p><strong>What would change my view:</strong> Evidence that frozen-model probes routinely disagree with causal interventions on the same model, or that they add nothing over held-out accuracy when choosing between models.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/1909.03368">Hewitt and Liang, Designing and Interpreting Probes with Control Tasks</a></li></ul></div></details></section>
+    <section class="about-section" aria-labelledby="research-papers-title"><h2 id="research-papers-title">My Personal Paper Collection</h2><p>I enjoyed reading these papers and recommend them to anyone working on the same themes. They are grouped by theme, starting with my current area.</p><details class="research-archive"><summary>Show 14 themes</summary><ol class="research-topics"><li class="research-topic"><h3>Steering and monitoring generative robot policies</h3><p>These papers adapt or check a pretrained robot policy without retraining it, which is the question behind my current research.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/2506.15799">Wagenmaker et al., Steering Your Diffusion Policy with Latent Space Reinforcement Learning (DSRL)</a></li><li><a href="https://arxiv.org/abs/2606.22729">Temporal Logic Guidance for Action-Only Diffusion Policies with World Models</a></li><li><a href="https://arxiv.org/abs/2410.04640">Agia et al., Unpacking Failure Modes of Generative Policies: Runtime Monitoring of Consistency and Progress</a></li></ul></li><li class="research-topic"><h3>Deep learning foundations</h3><p>The first AI research thread is the question behind neural networks themselves: what kinds of functions can trainable systems represent, and what architectural biases make that representation practical?</p><ul class="research-sources"><li><a href="https://doi.org/10.1007/BF02551274">George Cybenko, Approximation by Superpositions of a Sigmoidal Function</a></li></ul></li><li class="research-topic"><h3>Architectures for representation learning</h3><p>CNNs and transformers show the central AI research move: choose a computation pattern that matches the structure of the data, then train the whole pipeline end to end.</p><ul class="research-sources"><li><a href="https://doi.org/10.1109/5.726791">Yann LeCun et al., Gradient-Based Learning Applied to Document Recognition</a></li><li><a href="https://arxiv.org/abs/1706.03762">Ashish Vaswani et al., Attention Is All You Need</a></li></ul></li><li class="research-topic"><h3>Efficient model adaptation</h3><p>Large models make adaptation a first-class research problem: how much can a model specialize without retraining every parameter or adding unacceptable inference cost?</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/2106.09685">Hu et al., LoRA: Low-Rank Adaptation of Large Language Models</a></li></ul></li><li class="research-topic"><h3>Controllable generation and diffusion language models</h3><p>Controllable generation asks whether generation can be steered by explicit conditions while preserving fluency, diversity, and task usefulness.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/2205.14217">Li et al., Diffusion-LM Improves Controllable Text Generation</a></li></ul></li><li class="research-topic"><h3>Memory and test-time learning</h3><p>Frontier AI systems increasingly need mechanisms for long context, persistent memory, and adaptation during use rather than only during pretraining.</p><ul class="research-sources"><li><a href="https://research.google/blog/titans-miras-helping-ai-have-long-term-memory/">Google Research, Titans and MIRAS: helping AI have long-term memory</a></li></ul></li><li class="research-topic"><h3>Deep reinforcement learning</h3><p>Deep RL studies how trainable systems can learn useful policies from delayed, sparse, and changing feedback instead of fixed labeled datasets.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/1312.5602">Mnih et al., Playing Atari with Deep Reinforcement Learning</a></li></ul></li><li class="research-topic"><h3>Reinforcement learning for reasoning</h3><p>Reasoning-focused RL turns model behavior into an optimization target, raising questions about rewards, emergence, distillation, and where process supervision matters.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/2501.12948">DeepSeek-AI, DeepSeek-R1</a></li><li><a href="https://arxiv.org/abs/2402.03300">DeepSeek-AI, DeepSeekMath</a></li></ul></li><li class="research-topic"><h3>Explainable AI as model evaluation</h3><p>Interpretability matters most when accuracy is not enough: deployment, trust, scientific discovery, fairness, and debugging all require sharper explanations.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/1702.08608">Doshi-Velez and Kim, Towards A Rigorous Science of Interpretable Machine Learning</a></li><li><a href="/blog/peeking-inside-the-black-box/">Essay: Peeking Inside the Black Box</a></li></ul></li><li class="research-topic"><h3>Feature attribution and explanation skepticism</h3><p>LIME, SHAP, saliency maps, and their critiques form a useful testbed for asking whether explanations are faithful, stable, and actually useful to users.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/1602.04938">Ribeiro et al., Why Should I Trust You?</a></li><li><a href="https://arxiv.org/abs/1810.03292">Adebayo et al., Sanity Checks for Saliency Maps</a></li></ul></li><li class="research-topic"><h3>Representation analysis and probing</h3><p>Representation analysis asks what information is encoded inside a model, how it changes across layers, and whether probes reveal structure or only probe capacity.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/1206.5538">Bengio et al., Representation Learning: A Review and New Perspectives</a></li><li><a href="https://arxiv.org/abs/1909.03368">Hewitt and Liang, Designing and Interpreting Probes with Control Tasks</a></li></ul></li><li class="research-topic"><h3>Mechanistic interpretability</h3><p>Mechanistic interpretability is the attempt to reverse-engineer neural networks as computation: circuits, features, induction heads, superposition, and scalable tooling.</p><ul class="research-sources"><li><a href="https://transformer-circuits.pub/2021/framework/index.html">Elhage et al., A Mathematical Framework for Transformer Circuits</a></li><li><a href="https://transformer-circuits.pub/2022/toy_model/index.html">Elhage et al., Toy Models of Superposition</a></li></ul></li><li class="research-topic"><h3>Agent evaluation, tool use, and verification</h3><p>Agent research should be measured by accuracy, cost, latency, repeatability, tool behavior, and whether verification loops catch errors before they compound.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/2407.01502">Kapoor et al., AI Agents That Matter</a></li><li><a href="https://arxiv.org/abs/2210.03629">Yao et al., ReAct: Synergizing Reasoning and Acting in Language Models</a></li></ul></li><li class="research-topic"><h3>Routing, model fusion, and efficient specialization</h3><p>Mixture-of-experts, cascades, model merging, task arithmetic, and speculative decoding all ask how to activate only the computation a task deserves.</p><ul class="research-sources"><li><a href="https://arxiv.org/abs/1701.06538">Shazeer et al., Outrageously Large Neural Networks</a></li><li><a href="https://arxiv.org/abs/2211.17192">Leviathan et al., Fast Inference from Transformers via Speculative Decoding</a></li></ul></li></ol></details></section>
       </main>
       
       <footer class="site-footer" aria-label="Site footer">

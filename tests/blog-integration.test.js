@@ -219,14 +219,15 @@ test("build-pages emits blog routes when manifest exists", async () => {
     assert.ok(!blogIndex.includes("subscribe-panel"));
     assert.ok(!blogIndex.includes('class="reading-trail"'));
     assert.ok(blogIndex.includes("Stable Diffusion XL"));
-    assert.ok(blogIndex.includes('<time datetime="2026-07-01">2026-07-01</time>'));
+    assert.ok(blogIndex.includes('<time datetime="2025-12-08">2025-12-08</time>'));
     assert.ok(!blogIndex.includes("Start with these"));
     // Issue #15: writing is grouped by topic (manifest section), not by year.
     assert.ok(blogIndex.includes('<h2 class="blog-section-heading" id="topic-ai-research-deep-dives-title">AI Research Deep Dives</h2>'));
     assert.ok(blogIndex.includes('<a href="#topic-a-developer-s-memoir" data-blog-topic-link>'));
     assert.ok(blogIndex.includes('<span class="blog-post-chapter" aria-label="Chapter 1">01</span>'));
     assert.ok(!blogIndex.includes('<h2>2026</h2>'));
-    assert.ok(!blogIndex.includes("blog_intro"), "the decorative intro image no longer precedes the archive");
+    assert.ok(blogIndex.includes('<img class="blog-intro-image" src="https://github.com/Praneeth-Suresh/Praneeth-Suresh/raw/main/blog_intro.png?raw=true"'), "the intro image links to the GitHub-hosted file");
+    assert.ok(blogIndex.indexOf("grouped by topic.</p><img") > 0, "the intro image sits directly below the subtitle");
     assert.ok(blogIndex.includes(`<meta name="description" content="Essays and project write-ups by Praneeth Suresh: AI research reading, engineering decisions, and project retrospectives." />`));
     assert.ok(blogIndex.includes('<link rel="canonical" href="https://notes.praneeth-suresh-s.workers.dev/blog/" />'));
     // The public site name comes from content/site-metadata.json, not the caller (audit C12).
@@ -245,7 +246,7 @@ test("build-pages emits blog routes when manifest exists", async () => {
     );
     assert.ok(!postHtml.includes("subscribe-panel"));
     assert.ok(!postHtml.includes('class="reading-trail"'));
-    assert.ok(postHtml.includes('<dt>Published</dt><dd><time datetime="2026-06-04">2026-06-04</time>'));
+    assert.ok(postHtml.includes('<dt>Published</dt><dd><time datetime="2025-07-01">2025-07-01</time>'));
     assert.ok(postHtml.includes('content="Launching Off · Writing · Praneeth Suresh preview from Praneeth Suresh."'));
     assert.ok(!/newsletter|monthly/iu.test(postHtml), "no email newsletter is promised");
     assert.ok(postHtml.includes('href="https://nodejs.org/"'), "malformed Node.js link fixed");
@@ -271,8 +272,8 @@ test("build-pages emits blog routes when manifest exists", async () => {
     assert.equal(postBlogSchema["@id"], "https://notes.praneeth-suresh-s.workers.dev/blog/unic-launching-off/#blogposting");
     assert.equal(postBlogSchema.mainEntityOfPage["@id"], "https://notes.praneeth-suresh-s.workers.dev/blog/unic-launching-off/#webpage");
     assert.equal(postBlogSchema.isPartOf["@id"], "https://notes.praneeth-suresh-s.workers.dev/#website");
-    assert.equal(postBlogSchema.datePublished, "2026-06-04");
-    assert.equal(postBlogSchema.dateModified, "2026-06-04");
+    assert.equal(postBlogSchema.datePublished, "2025-07-01");
+    assert.equal(postBlogSchema.dateModified, "2025-07-01");
     assert.ok(postSchemas.some((schema) => schemaTypes(schema).includes("Person")));
     assert.ok(postSchemas.some((schema) => schemaTypes(schema).includes("Organization")));
     assert.ok(postSchemas.some((schema) => schemaTypes(schema).includes("WebSite")));
@@ -303,37 +304,23 @@ test("build-pages emits blog routes when manifest exists", async () => {
       "utf8",
     );
     assert.ok(flagshipHtml.includes("<h1>The mental models of deep learning</h1>"));
-    assert.ok(flagshipHtml.includes("In this essay"));
-    assert.ok(flagshipHtml.includes("Research question"));
-    assert.ok(flagshipHtml.includes("Papers in the trail"));
-    assert.ok(flagshipHtml.includes("Model and mechanism"));
-    assert.ok(flagshipHtml.includes("Why this matters"));
-    assert.ok(flagshipHtml.includes("Questions readers usually ask"));
+    assert.ok(flagshipHtml.includes("Here’s my weekly summary of the papers that I have read in the start of December 2025."));
+    assert.ok(flagshipHtml.includes("the science of creating trainable information processing workflows"));
     assert.ok(flagshipHtml.includes("Copy link"));
-    assert.ok(flagshipHtml.includes("paper trail"));
     assert.ok(flagshipHtml.includes('data-analytics-event="copy_share_link_click"'));
-    assert.ok(flagshipHtml.includes("Is deep learning research only about bigger models?"));
-    assert.ok(flagshipHtml.includes("Why include reinforcement learning beside architecture papers?"));
-    assert.ok(flagshipHtml.includes("Further reading"));
-    assert.ok(flagshipHtml.includes("Corrections and clarifications"));
-    assert.ok(flagshipHtml.includes('href="/artifacts/deep-learning-paper-trail.md"'));
     assert.ok(!flagshipHtml.includes("subscribe-panel"));
     assert.ok(flagshipHtml.includes('href="/errata/"'));
-    assert.ok(flagshipHtml.includes('href="/about/research/"'));
-    assert.ok(flagshipHtml.includes("George Cybenko"));
-    assert.ok(flagshipHtml.includes("Yann LeCun"));
-    assert.ok(flagshipHtml.includes("Ashish Vaswani"));
-    assert.ok(flagshipHtml.includes("Volodymyr Mnih"));
+    assert.ok(flagshipHtml.includes("Cybenko, George"));
+    assert.ok(flagshipHtml.includes("Lecun, Y."));
+    assert.ok(flagshipHtml.includes("Vaswani, Ashish"));
+    assert.ok(flagshipHtml.includes("Mnih, Volodymyr"));
     assert.ok(flagshipHtml.includes('<meta name="description" content="AI research explained through foundational deep learning papers: universal approximation, convolutional architectures, transformers, reinforcement learning, and the open question of task-fit architecture." />'));
     assert.ok(flagshipHtml.includes('<meta property="og:description" content="A paper-backed AI research essay connecting Cybenko, LeCun, Vaswani, Mnih, architecture design, representation learning, and the limits of today&#39;s theory." />'));
     assert.ok(flagshipHtml.includes('<meta name="twitter:image" content="https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg" />'));
     assert.ok(flagshipHtml.includes('"headline":"The mental models of deep learning"'));
     assert.ok(flagshipHtml.includes('"description":"AI research explained through foundational deep learning papers: universal approximation, convolutional architectures, transformers, reinforcement learning, and the open question of task-fit architecture."'));
-    assert.ok(flagshipHtml.includes('"@type":"FAQPage"'));
-    assert.ok(flagshipHtml.includes('"name":"Is deep learning research only about bigger models?"'));
-    assert.ok(flagshipHtml.includes('"name":"Why include reinforcement learning beside architecture papers?"'));
     const flagshipSchemas = parseJsonLd(flagshipHtml);
-    const flagshipFaqSchema = flagshipSchemas.find((schema) => schema["@type"] === "FAQPage");
+    assert.equal(flagshipSchemas.some((schema) => schema["@type"] === "FAQPage"), false);
     const flagshipBlogSchema = flagshipSchemas.find((schema) => schemaTypes(schema).includes("BlogPosting"));
     assert.equal(
       flagshipBlogSchema["@id"],
@@ -343,26 +330,6 @@ test("build-pages emits blog routes when manifest exists", async () => {
     assert.equal(flagshipBlogSchema.author["@id"], "https://notes.praneeth-suresh-s.workers.dev/#person");
     assert.equal(flagshipBlogSchema.keywords, "AI research, deep learning, paper trail");
     assert.ok(flagshipSchemas.some((schema) => schemaTypes(schema).includes("WebPage")));
-    assert.deepEqual(
-      flagshipFaqSchema.mainEntity.map((item) => ({
-        question: item.name,
-        answer: item.acceptedAnswer.text,
-      })),
-      [
-        {
-          question: "Is deep learning research only about bigger models?",
-          answer: "No. The essay treats scale as one axis, but the main question is how architectures, objectives, data, and training loops make a model fit the structure of a task.",
-        },
-        {
-          question: "Why include reinforcement learning beside architecture papers?",
-          answer: "Deep RL is part of the same AI research question because it asks how a trainable system can discover useful behavior from delayed, noisy feedback instead of only labeled examples.",
-        },
-        {
-          question: "What gap does this reading trail leave open?",
-          answer: "It leaves open a theory of when a particular architecture, training objective, or memory mechanism is the right fit for a task rather than merely an empirically successful choice.",
-        },
-      ],
-    );
 
     // Check images copied
     const images = await fs.readdir(path.join(tmpOut, "blog", "images"));
@@ -419,7 +386,7 @@ test("build-pages emits blog routes when manifest exists", async () => {
       "AI research explained through foundational deep learning papers: universal approximation, convolutional architectures, transformers, reinforcement learning, and the open question of task-fit architecture.",
     );
     assert.ok(
-      flagshipSearchEntry.searchableText.includes("Research question"),
+      flagshipSearchEntry.searchableText.includes("core mental models in the field of deep learning"),
     );
     const hackathonSearchEntry = searchIndex.find((entry) => entry.slug === "blog/how-to-win-a-hackathon");
     assert.equal(

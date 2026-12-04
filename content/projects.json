@@ -63,7 +63,6 @@
       "limitation": "The checks detect changes; they do not prove an agent's change is correct, and anyone with write access can update the manifest. Beryl still depends on human review and branch protection.",
       "result": "Used in this repository, where the check gate runs before every change; a benchmark of whether machine-readable policies improve agent outcomes is in progress as CP3106 independent research and has no results yet.",
       "codeUrl": "https://github.com/Praneeth-Suresh/Beryl",
-      "writeupUrl": "/blog/beryl-02-what-i-built/",
       "tags": ["agentic-coding", "developer-tools", "testing", "code-review"]
     },
     {
@@ -126,7 +125,7 @@
         "label": "The live graph and its source.",
         "kind": "list",
         "items": [
-          "Live site: aisoc-corpus.aisocietysoc.workers.dev",
+          "Live site: https://aisoc-corpus.aisocietysoc.workers.dev/",
           "Content validation, unit tests, and Playwright checks run in the repository",
           "6 topic files published at the time of writing"
         ]

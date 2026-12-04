@@ -11,6 +11,13 @@
     { "from": "/contact/", "to": "/about/#contact", "reason": "Contact and collaboration guidance moved to About." },
     { "from": "/research-taste/", "to": "/about/research/", "reason": "Research questions and sources moved to the About research page (2026-11-28)." },
     { "from": "/subscribe/", "to": "/feed.xml", "reason": "RSS is the sole follow mechanism." },
+    { "from": "/blog/a-research-program-for-inspectable-ml/", "to": "/blog/", "reason": "Post retired from the writing index (2026-12-04)." },
+    { "from": "/blog/beryl-01-why-agents-md-isnt-enough/", "to": "/blog/", "reason": "Post retired from the writing index (2026-12-04)." },
+    { "from": "/blog/beryl-02-what-i-built/", "to": "/blog/", "reason": "Post retired from the writing index (2026-12-04)." },
+    { "from": "/blog/beryl-03-building-in-public-week-1/", "to": "/blog/", "reason": "Post retired from the writing index (2026-12-04)." },
+    { "from": "/blog/engineering-discipline-for-agentic-coding/", "to": "/blog/", "reason": "Post retired from the writing index (2026-12-04)." },
+    { "from": "/blog/forecasting-the-limit-order-book/", "to": "/blog/", "reason": "Post retired from the writing index (2026-12-04)." },
+    { "from": "/blog/np-completeness-formal-definition-proof-sketches-and-reductions/", "to": "/blog/", "reason": "Post retired from the writing index (2026-12-04)." },
     { "from": "/collaborate/", "to": "/about/#contact", "reason": "Collaboration guidance lives directly in About contact." }
   ]
 }

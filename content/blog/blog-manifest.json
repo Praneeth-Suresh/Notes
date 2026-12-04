@@ -1,149 +1,88 @@
 {
-  "home": {
-    "markdownFile": "posts/home.md"
-  },
   "sections": [
     {
       "title": "AI Research Deep Dives",
       "subtitle": "Paper-backed essays",
       "posts": [
         {
-          "slug": "a-research-program-for-inspectable-ml",
-          "title": "A Research Program for Inspectable ML",
-          "description": "An essay on reading foundational deep learning papers as one research program and turning interpretability and representation analysis into a rigorous science.",
-          "socialPreview": "Why the next phase of deep learning depends on making interpretability and representation analysis rigorous, not just scaling models.",
-          "tags": ["AI research", "interpretability", "representation analysis"],
-          "faq": [
-            {
-              "question": "Is this just about scaling models?",
-              "answer": "No. The essay argues that progress comes from organizing computation around the structure of a task, then making learned representations inspectable enough to evaluate and trust."
-            },
-            {
-              "question": "What kind of interpretability does this argue for?",
-              "answer": "It favors frozen-model tools such as probing, representation analysis, attribution, and information-theoretic views that can become standard evaluation interfaces around trained systems."
-            }
-          ],
-          "chapter": null,
-          "publishedAt": "2026-07-01",
-          "markdownFile": "posts/a-research-program-for-inspectable-ml.md"
-        },
-        {
           "slug": "tracing-the-mental-models-of-deep-learning-lessons-from-foundational-papers",
           "title": "The mental models of deep learning",
           "description": "AI research explained through foundational deep learning papers: universal approximation, convolutional architectures, transformers, reinforcement learning, and the open question of task-fit architecture.",
           "socialPreview": "A paper-backed AI research essay connecting Cybenko, LeCun, Vaswani, Mnih, architecture design, representation learning, and the limits of today's theory.",
-          "tags": ["AI research", "deep learning", "paper trail"],
-          "faq": [
-            {
-              "question": "Is deep learning research only about bigger models?",
-              "answer": "No. The essay treats scale as one axis, but the main question is how architectures, objectives, data, and training loops make a model fit the structure of a task."
-            },
-            {
-              "question": "Why include reinforcement learning beside architecture papers?",
-              "answer": "Deep RL is part of the same AI research question because it asks how a trainable system can discover useful behavior from delayed, noisy feedback instead of only labeled examples."
-            },
-            {
-              "question": "What gap does this reading trail leave open?",
-              "answer": "It leaves open a theory of when a particular architecture, training objective, or memory mechanism is the right fit for a task rather than merely an empirically successful choice."
-            }
+          "tags": [
+            "AI research",
+            "deep learning",
+            "paper trail"
           ],
           "chapter": null,
-          "publishedAt": "2026-07-04",
+          "publishedAt": "2025-12-08",
           "markdownFile": "posts/tracing-the-mental-models-of-deep-learning-lessons-from-foundational-papers.md"
         },
         {
           "slug": "peeking-inside-the-black-box",
           "title": "Peeking Inside the Black Box",
-          "tags": ["interpretability", "AI research"],
+          "tags": [
+            "interpretability",
+            "AI research"
+          ],
           "chapter": null,
-          "publishedAt": "2026-06-04",
+          "publishedAt": "2025-12-30",
           "markdownFile": "posts/peeking-inside-the-black-box.md"
         },
         {
           "slug": "more-on-interpretability",
           "title": "Diving Deep into Interpretability",
-          "tags": ["interpretability", "research notes"],
+          "tags": [
+            "interpretability",
+            "research notes"
+          ],
           "chapter": null,
-          "publishedAt": "2026-06-04",
+          "publishedAt": "2026-01-05",
           "markdownFile": "posts/more-on-interpretability.md"
         },
         {
           "slug": "from-alchemy-to-science",
           "title": "From Alchemy to Science",
-          "tags": ["AI research", "research taste"],
+          "tags": [
+            "AI research",
+            "research taste"
+          ],
           "chapter": null,
-          "publishedAt": "2026-06-04",
+          "publishedAt": "2026-01-12",
           "markdownFile": "posts/from-alchemy-to-science.md"
         },
         {
           "slug": "approaching-the-frontiers",
           "title": "Approaching the Frontiers",
-          "tags": ["AI research", "frontiers"],
+          "tags": [
+            "AI research",
+            "frontiers"
+          ],
           "chapter": null,
-          "publishedAt": "2026-06-04",
+          "publishedAt": "2026-01-19",
           "markdownFile": "posts/approaching-the-frontiers.md"
         },
         {
           "slug": "the-era-we-live-in",
           "title": "The Era We Live In",
-          "tags": ["AI", "reflection"],
+          "tags": [
+            "AI",
+            "reflection"
+          ],
           "chapter": null,
-          "publishedAt": "2026-06-04",
+          "publishedAt": "2025-12-16",
           "markdownFile": "posts/the-era-we-live-in.md"
         },
         {
           "slug": "what-exactly-are-we-doing",
           "title": "What Intelligence Means for AI Research",
-          "tags": ["AI", "reflection"],
+          "tags": [
+            "AI",
+            "reflection"
+          ],
           "chapter": null,
-          "publishedAt": "2026-06-04",
+          "publishedAt": "2025-12-25",
           "markdownFile": "posts/what-exactly-are-we-doing.md"
-        }
-      ]
-    },
-    {
-      "title": "Engineering & Research Write-Ups",
-      "subtitle": "Project deep dives",
-      "posts": [
-        {
-          "slug": "engineering-discipline-for-agentic-coding",
-          "title": "An Engineering Discipline for Agentic Coding",
-          "description": "A project write-up on treating agent-assisted development as a verifiable engineering system with operating rules, skills, checks, and review boundaries.",
-          "socialPreview": "Agentic coding works best when stochastic generation is surrounded by deterministic checks, clear boundaries, and human accountability.",
-          "tags": ["agents", "AI engineering", "developer-tools"],
-          "faq": [
-            {
-              "question": "Is AgentCoding just a prompt collection?",
-              "answer": "No. The write-up frames AgentCoding as an operating system for agent-assisted development: canonical instructions, task routing, deterministic gates, security policy, and final reporting."
-            },
-            {
-              "question": "What problem does it solve?",
-              "answer": "It targets the reliability problem created when agents can generate code faster than humans can inspect it, using repository rules and checks to keep behavior bounded and reviewable."
-            }
-          ],
-          "chapter": null,
-          "publishedAt": "2026-07-01",
-          "markdownFile": "posts/engineering-discipline-for-agentic-coding.md"
-        },
-        {
-          "slug": "forecasting-the-limit-order-book",
-          "title": "Forecasting the Limit Order Book",
-          "description": "An applied ML write-up on mid-price movement forecasting with logistic regression, MLP, DeepLOB-style sequence modeling, and interpretability probes.",
-          "socialPreview": "A candid applied-ML case study on noisy limit order book forecasting, strong baselines, sequence models, and what the current metrics do and do not prove.",
-          "tags": ["machine-learning", "forecasting", "interpretability"],
-          "faq": [
-            {
-              "question": "Does this claim to be a production trading model?",
-              "answer": "No. The write-up presents exploratory notebook results and explicitly separates baseline metrics, validation signals, and reproducibility limitations from production claims."
-            },
-            {
-              "question": "Why include interpretability probes?",
-              "answer": "Because noisy financial data can reward artifacts. Feature ablation, saliency, and integrated gradients help test whether model behavior is tied to plausible order-book structure."
-            }
-          ],
-          "chapter": null,
-          "publishedAt": "2026-07-01",
-          "markdownFile": "posts/forecasting-the-limit-order-book.md"
         }
       ]
     },
@@ -154,51 +93,58 @@
         {
           "slug": "unic-launching-off",
           "title": "Launching Off",
-          "tags": ["project story", "builder journal"],
+          "tags": [
+            "project story",
+            "builder journal"
+          ],
           "chapter": 1,
-          "publishedAt": "2026-06-04",
+          "publishedAt": "2025-07-01",
           "markdownFile": "posts/unic-launching-off.md"
         },
         {
           "slug": "putting-users-first-rewrote-our-code",
           "title": "Putting Users First",
-          "tags": ["project story", "product"],
+          "tags": [
+            "project story",
+            "product"
+          ],
           "chapter": 2,
-          "publishedAt": "2026-06-04",
+          "publishedAt": "2025-07-19",
           "markdownFile": "posts/putting-users-first-rewrote-our-code.md"
         },
         {
           "slug": "best-case-worst-case",
           "title": "Best Case, Worst Case",
-          "tags": ["forecasting", "ethics", "project story"],
+          "tags": [
+            "forecasting",
+            "ethics",
+            "project story"
+          ],
           "chapter": 3,
-          "publishedAt": "2026-06-04",
+          "publishedAt": "2025-08-03",
           "markdownFile": "posts/best-case-worst-case.md"
         },
         {
           "slug": "how-to-turn-any-big-idea-into-real-impact",
           "title": "Tech for Society",
-          "tags": ["impact", "project story"],
+          "tags": [
+            "impact",
+            "project story"
+          ],
           "chapter": 4,
-          "publishedAt": "2026-06-04",
+          "publishedAt": "2025-08-10",
           "markdownFile": "posts/how-to-turn-any-big-idea-into-real-impact.md"
-        },
-        {
-          "slug": "beryl-01-why-agents-md-isnt-enough",
-          "title": "Why AGENTS.md Wasn't Enough for My Repo",
-          "description": "A first-person account of why scattered instruction files failed me and why a repo-owned boundary became the real problem to solve.",
-          "socialPreview": "I had a PR slip through conflicting instruction files, which pushed me to build a stricter repo-level system for agent workflows.",
-          "tags": ["AGENTS.md", "agent workflows", "repo governance"],
-          "chapter": 5,
-          "publishedAt": "2026-07-10",
-          "markdownFile": "posts/beryl-01-why-agents-md-isnt-enough.md"
         },
         {
           "slug": "how-to-win-a-hackathon",
           "title": "How to Win a Hackathon",
           "description": "A practical essay on why hackathons are won by matching the idea, demo, and technical work to the organizers and judging criteria.",
           "socialPreview": "Hackathons are not won by technical sophistication alone. They are won by understanding the requirements, the judges, and the idea they are ready to reward.",
-          "tags": ["hackathons", "product", "builder journal"],
+          "tags": [
+            "hackathons",
+            "product",
+            "builder journal"
+          ],
           "chapter": 6,
           "publishedAt": "2026-07-17",
           "markdownFile": "posts/how-to-win-a-hackathon.md"
@@ -206,58 +152,18 @@
       ]
     },
     {
-      "title": "Beryl in Public",
-      "subtitle": "Build notes from week one",
+      "title": "Headspace",
+      "subtitle": "Reflections",
       "posts": [
         {
-          "slug": "beryl-02-what-i-built",
-          "title": "What Beryl Actually Does (and What It Deliberately Doesn't)",
-          "description": "A practical walkthrough of the first working structure: `.beryl/agent/`, a deterministic check, and review evidence in files.",
-          "socialPreview": "The difference was moving checks from prompts to versioned repository files, then proving the behavior through deterministic checks.",
-          "tags": ["agent tooling", "automation", "developer workflow"],
-          "chapter": 1,
-          "publishedAt": "2026-07-10",
-          "markdownFile": "posts/beryl-02-what-i-built.md"
-        },
-        {
-          "slug": "beryl-03-building-in-public-week-1",
-          "title": "Week 1 of Building Beryl in Public: What People Told Me",
-          "description": "What the first feedback cycle exposed in week one: strictness tradeoffs, false positives, and direction for future iterations.",
-          "socialPreview": "The check surfaced real mismatch cases, and this week shaped the first iteration around realistic review boundaries and feedback loops.",
-          "tags": ["feedback", "agent governance", "open build"],
-          "chapter": 2,
-          "publishedAt": "2026-07-10",
-          "markdownFile": "posts/beryl-03-building-in-public-week-1.md"
-        }
-      ]
-    },
-    {
-      "title": "Algorithms Archive",
-      "subtitle": "Theoretical computer science essay",
-      "posts": [
-        {
-          "slug": "np-completeness-formal-definition-proof-sketches-and-reductions",
-          "title": "NP-Completeness: Formal Definition, Proof Sketches, and Reductions",
-          "description": "NP-completeness explained through formal definitions, proof sketches, reductions, and why hardness evidence changes algorithm design.",
-          "socialPreview": "A proof-backed guide to NP-completeness: formal definition, reductions, Cook, Karp, and the design consequences of hardness evidence.",
-          "tags": ["algorithms", "complexity", "proofs"],
-          "faq": [
-            {
-              "question": "Does NP-complete mean impossible to solve quickly?",
-              "answer": "No. NP-complete means that a polynomial-time exact algorithm for this problem would imply polynomial-time algorithms for every problem in NP. It is strong evidence to change the design target, not a proof that every useful instance is hopeless."
-            },
-            {
-              "question": "Why do NP-completeness proofs use decision problems?",
-              "answer": "The definitions of P, NP, and NP-completeness are stated for languages with yes/no answers. Optimization problems usually enter the framework through threshold versions, such as asking whether there is a tour with cost at most K."
-            },
-            {
-              "question": "What is the most common weak point in a reduction proof?",
-              "answer": "The reverse direction. It is not enough to show that a satisfying source solution creates a target solution. You also need to show that every target solution decodes into a valid source solution."
-            }
+          "slug": "what-went-wrong",
+          "title": "What went wrong?",
+          "tags": [
+            "reflection"
           ],
           "chapter": null,
-          "publishedAt": "2026-06-19",
-          "markdownFile": "posts/np-completeness-formal-definition-proof-sketches-and-reductions.md"
+          "publishedAt": "2026-12-04",
+          "markdownFile": "posts/what-went-wrong.md"
         }
       ]
     }

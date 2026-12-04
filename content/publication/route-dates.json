@@ -3,96 +3,72 @@
   "description": "Per-route sitemap dates. A route's date changes only when the fingerprint of its authoritative content changes. Maintained by scripts/update-route-dates.js; the build fails if this file is stale.",
   "routes": {
     "/": {
-      "fingerprint": "65bf520e2ed7301f3d277c15968e9489",
-      "lastModified": "2026-11-28"
+      "fingerprint": "f1ec321e419446fb557063f6aa8768a1",
+      "lastModified": "2026-12-04"
     },
     "/about/": {
-      "fingerprint": "c3ddf62e992ae754a94cb8d6655d649e",
-      "lastModified": "2026-11-28"
+      "fingerprint": "4aa102522bdbf0c113daf605f99854ea",
+      "lastModified": "2026-12-04"
     },
     "/about/research/": {
-      "fingerprint": "c86a7329639d2010b61086d11bbeaee4",
-      "lastModified": "2026-11-28"
+      "fingerprint": "d831466756e0a44aaa2eb5880f6b7c31",
+      "lastModified": "2026-12-04"
     },
     "/blog/": {
-      "fingerprint": "ba8046756c5a1292568536ff765d809a",
-      "lastModified": "2026-10-31"
-    },
-    "/blog/a-research-program-for-inspectable-ml/": {
-      "fingerprint": "258cb22b1173cf94d78a25f372468b0d",
-      "lastModified": "2026-07-01"
+      "fingerprint": "31b3031e730b4270fb13e38ffc503303",
+      "lastModified": "2026-12-04"
     },
     "/blog/approaching-the-frontiers/": {
-      "fingerprint": "df64b46baadb90b3982eaf6894a6e003",
-      "lastModified": "2026-06-04"
-    },
-    "/blog/beryl-01-why-agents-md-isnt-enough/": {
-      "fingerprint": "e73243f8fc05a0e9c728b103b8298c6f",
-      "lastModified": "2026-07-10"
-    },
-    "/blog/beryl-02-what-i-built/": {
-      "fingerprint": "7a115cebb120bdb61c2629cb3cfa2063",
-      "lastModified": "2026-07-10"
-    },
-    "/blog/beryl-03-building-in-public-week-1/": {
-      "fingerprint": "641159c6e39b131c1b6df8f4add9e56b",
-      "lastModified": "2026-07-10"
+      "fingerprint": "a52ee7994e349ba0397d79c5cf3aecd3",
+      "lastModified": "2026-12-04"
     },
     "/blog/best-case-worst-case/": {
-      "fingerprint": "cba9170932038d79ccf524901408b974",
-      "lastModified": "2026-06-04"
-    },
-    "/blog/engineering-discipline-for-agentic-coding/": {
-      "fingerprint": "446729ec2a41485fc6c4cad1c96cc379",
-      "lastModified": "2026-07-01"
-    },
-    "/blog/forecasting-the-limit-order-book/": {
-      "fingerprint": "3a21f786429773744a6143d2a9150899",
-      "lastModified": "2026-07-01"
+      "fingerprint": "583188f92b9f3bbf9c2e199241b48c6f",
+      "lastModified": "2026-12-04"
     },
     "/blog/from-alchemy-to-science/": {
-      "fingerprint": "ee2b26d7fc1b8e537e03be80ce6318b7",
-      "lastModified": "2026-06-04"
+      "fingerprint": "ca4838576e5d089e4005b4954e6993d9",
+      "lastModified": "2026-12-04"
     },
     "/blog/how-to-turn-any-big-idea-into-real-impact/": {
-      "fingerprint": "3ed704433ae898750e8207234c630abf",
-      "lastModified": "2026-06-04"
+      "fingerprint": "cd0b77cccabb1c33cc50b6a453e425d1",
+      "lastModified": "2026-12-04"
     },
     "/blog/how-to-win-a-hackathon/": {
       "fingerprint": "554c4813e662b6d015358f0c099f352c",
       "lastModified": "2026-07-17"
     },
     "/blog/more-on-interpretability/": {
-      "fingerprint": "d79c8b7c81bbe1d5b7efef5e210bdfd7",
-      "lastModified": "2026-06-04"
-    },
-    "/blog/np-completeness-formal-definition-proof-sketches-and-reductions/": {
-      "fingerprint": "6290fc0deccd2c69125ba68ce188f1f8",
-      "lastModified": "2026-11-28"
+      "fingerprint": "0e4888d3c768952c9325737037c57bc5",
+      "lastModified": "2026-12-04"
     },
     "/blog/peeking-inside-the-black-box/": {
-      "fingerprint": "604fae755700df8d6cea239309a50708",
-      "lastModified": "2026-06-04"
+      "fingerprint": "9b0106a3c6511879fbd0c20249d0ac8c",
+      "lastModified": "2026-12-04"
     },
     "/blog/putting-users-first-rewrote-our-code/": {
-      "fingerprint": "92fdb73e7790c2263acd88903126ee14",
-      "lastModified": "2026-06-04"
+      "fingerprint": "ee42c7312be2ce7af02e74a60a8c0c9c",
+      "lastModified": "2026-12-04"
     },
     "/blog/the-era-we-live-in/": {
-      "fingerprint": "4e642439a10df31b9ccc7a48e3940335",
-      "lastModified": "2026-06-04"
+      "fingerprint": "7cb9273ca5657e35cb93a0452c84ffcd",
+      "lastModified": "2026-12-04"
     },
     "/blog/tracing-the-mental-models-of-deep-learning-lessons-from-foundational-papers/": {
-      "fingerprint": "f163711c45f4adb942e12ab747213441",
-      "lastModified": "2026-11-28"
+      "fingerprint": "51930efaa0738cb7cd2a94089e15ee74",
+      "lastModified": "2026-12-04"
     },
     "/blog/unic-launching-off/": {
-      "fingerprint": "9106d89ea4906d304281d5086f22645a",
-      "lastModified": "2026-06-04"
+      "fingerprint": "510588d86c286e93afab1c11fcbbb6d5",
+      "lastModified": "2026-12-04"
     },
     "/blog/what-exactly-are-we-doing/": {
-      "fingerprint": "eb14effc981b3423ecd8e88e56c1a2b5",
-      "lastModified": "2026-06-04"
+      "fingerprint": "3f9d34c277e771b8bd65b4d42ea98652",
+      "lastModified": "2026-12-04"
+    },
+    "/blog/what-went-wrong/": {
+      "fingerprint": "b2119414a9055b1a67c0ac95331cb8a6",
+      "lastModified": "2026-12-04"
     },
     "/errata/": {
       "fingerprint": "56c84ef2c0289e77a911d0bd061a56af",
@@ -107,12 +83,12 @@
       "lastModified": "2026-11-28"
     },
     "/projects/ai-society-corpus/": {
-      "fingerprint": "42e7751099e0d6232d7bffca54c43bb8",
-      "lastModified": "2026-09-30"
+      "fingerprint": "e388581b3e5f7e2db78acb5dcfa50b90",
+      "lastModified": "2026-12-04"
     },
     "/projects/beryl/": {
-      "fingerprint": "e204fff879e411c35810fb38fc4d7712",
-      "lastModified": "2026-09-30"
+      "fingerprint": "887b8dda8df33cd6d00ba54b7c3f4b6f",
+      "lastModified": "2026-12-04"
     },
     "/projects/frag-tax/": {
       "fingerprint": "ee86973dc732169582b081673811d6ac",

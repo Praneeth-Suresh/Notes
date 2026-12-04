@@ -3,221 +3,61 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>NP-Completeness: Formal Definition, Proof Sketches, and Reductions — Praneeth Suresh</title>
+    <title>Policy Trace Lab — Praneeth Suresh</title>
 
-    <meta name="description" content="NP-completeness explained through formal definitions, proof sketches, reductions, and why hardness evidence changes algorithm design." />
-    <link rel="canonical" href="https://notes.praneeth-suresh-s.workers.dev/blog/np-completeness-formal-definition-proof-sketches-and-reductions/" />
-    <meta property="og:title" content="NP-Completeness: Formal Definition, Proof Sketches, and Reductions · Writing · Praneeth Suresh" />
-    <meta property="og:description" content="A proof-backed guide to NP-completeness: formal definition, reductions, Cook, Karp, and the design consequences of hardness evidence." />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="https://notes.praneeth-suresh-s.workers.dev/blog/np-completeness-formal-definition-proof-sketches-and-reductions/" />
+    <meta name="description" content="A workbench that checks whether a new robot policy is worse than the old one, and opens the replay at the timestep where it went wrong." />
+    <link rel="canonical" href="https://notes.praneeth-suresh-s.workers.dev/projects/policy-trace-lab/" />
+    <meta property="og:title" content="Policy Trace Lab · Projects · Praneeth Suresh" />
+    <meta property="og:description" content="A workbench that checks whether a new robot policy is worse than the old one, and opens the replay at the timestep where it went wrong." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://notes.praneeth-suresh-s.workers.dev/projects/policy-trace-lab/" />
     <meta property="og:site_name" content="Praneeth Suresh" />
     <meta property="og:image" content="https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg" />
     <meta property="og:image:type" content="image/svg+xml" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="NP-Completeness: Formal Definition, Proof Sketches, and Reductions · Writing · Praneeth Suresh preview from Praneeth Suresh." />
+    <meta property="og:image:alt" content="Policy Trace Lab · Projects · Praneeth Suresh preview from Praneeth Suresh." />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="NP-Completeness: Formal Definition, Proof Sketches, and Reductions · Writing · Praneeth Suresh" />
-    <meta name="twitter:description" content="A proof-backed guide to NP-completeness: formal definition, reductions, Cook, Karp, and the design consequences of hardness evidence." />
+    <meta name="twitter:title" content="Policy Trace Lab · Projects · Praneeth Suresh" />
+    <meta name="twitter:description" content="A workbench that checks whether a new robot policy is worse than the old one, and opens the replay at the timestep where it went wrong." />
     <meta name="twitter:image" content="https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg" />
-    <meta name="twitter:image:alt" content="NP-Completeness: Formal Definition, Proof Sketches, and Reductions · Writing · Praneeth Suresh preview from Praneeth Suresh." />
+    <meta name="twitter:image:alt" content="Policy Trace Lab · Projects · Praneeth Suresh preview from Praneeth Suresh." />
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","@id":"https://notes.praneeth-suresh-s.workers.dev/#person","name":"Praneeth Suresh","url":"https://notes.praneeth-suresh-s.workers.dev/about/","sameAs":["https://github.com/Praneeth-Suresh","https://www.linkedin.com/in/praneeth-suresh-a114aa250/"],"jobTitle":"ML engineer and computer science student","knowsAbout":["AI research","Algorithms","Computer science","Software engineering","Agent reliability"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","@id":"https://notes.praneeth-suresh-s.workers.dev/#organization","name":"Praneeth Suresh","url":"https://notes.praneeth-suresh-s.workers.dev/","logo":"https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg","founder":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#person"},"sameAs":["https://github.com/Praneeth-Suresh","https://www.linkedin.com/in/praneeth-suresh-a114aa250/"]}</script>
     <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://notes.praneeth-suresh-s.workers.dev/#website","name":"Praneeth Suresh","url":"https://notes.praneeth-suresh-s.workers.dev/","inLanguage":"en","publisher":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#organization"},"author":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#person"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://notes.praneeth-suresh-s.workers.dev/notes/?q={search_term_string}#search"},"query-input":"required name=search_term_string"}}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://notes.praneeth-suresh-s.workers.dev/blog/np-completeness-formal-definition-proof-sketches-and-reductions/#webpage","url":"https://notes.praneeth-suresh-s.workers.dev/blog/np-completeness-formal-definition-proof-sketches-and-reductions/","name":"NP-Completeness: Formal Definition, Proof Sketches, and Reductions · Writing · Praneeth Suresh","description":"NP-completeness explained through formal definitions, proof sketches, reductions, and why hardness evidence changes algorithm design.","inLanguage":"en","isPartOf":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg"}}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","@id":"https://notes.praneeth-suresh-s.workers.dev/blog/np-completeness-formal-definition-proof-sketches-and-reductions/#blogposting","headline":"NP-Completeness: Formal Definition, Proof Sketches, and Reductions","description":"NP-completeness explained through formal definitions, proof sketches, reductions, and why hardness evidence changes algorithm design.","image":"https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg","author":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#person"},"publisher":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#organization"},"isPartOf":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#website"},"mainEntityOfPage":{"@id":"https://notes.praneeth-suresh-s.workers.dev/blog/np-completeness-formal-definition-proof-sketches-and-reductions/#webpage"},"url":"https://notes.praneeth-suresh-s.workers.dev/blog/np-completeness-formal-definition-proof-sketches-and-reductions/","datePublished":"2026-06-19","dateModified":"2026-06-19","keywords":"algorithms, complexity, proofs"}</script>
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","@id":"https://notes.praneeth-suresh-s.workers.dev/blog/np-completeness-formal-definition-proof-sketches-and-reductions/#faq","mainEntity":[{"@type":"Question","name":"Does NP-complete mean impossible to solve quickly?","acceptedAnswer":{"@type":"Answer","text":"No. NP-complete means that a polynomial-time exact algorithm for this problem would imply polynomial-time algorithms for every problem in NP. It is strong evidence to change the design target, not a proof that every useful instance is hopeless."}},{"@type":"Question","name":"Why do NP-completeness proofs use decision problems?","acceptedAnswer":{"@type":"Answer","text":"The definitions of P, NP, and NP-completeness are stated for languages with yes/no answers. Optimization problems usually enter the framework through threshold versions, such as asking whether there is a tour with cost at most K."}},{"@type":"Question","name":"What is the most common weak point in a reduction proof?","acceptedAnswer":{"@type":"Answer","text":"The reverse direction. It is not enough to show that a satisfying source solution creates a target solution. You also need to show that every target solution decodes into a valid source solution."}}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","@id":"https://notes.praneeth-suresh-s.workers.dev/projects/policy-trace-lab/#webpage","url":"https://notes.praneeth-suresh-s.workers.dev/projects/policy-trace-lab/","name":"Policy Trace Lab · Projects · Praneeth Suresh","description":"A workbench that checks whether a new robot policy is worse than the old one, and opens the replay at the timestep where it went wrong.","inLanguage":"en","isPartOf":{"@id":"https://notes.praneeth-suresh-s.workers.dev/#website"},"primaryImageOfPage":{"@type":"ImageObject","url":"https://notes.praneeth-suresh-s.workers.dev/assets/social/theoretical-cs-preview.svg"},"dateModified":"2026-11-28"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://notes.praneeth-suresh-s.workers.dev/"},{"@type":"ListItem","position":2,"name":"Projects","item":"https://notes.praneeth-suresh-s.workers.dev/projects/"},{"@type":"ListItem","position":3,"name":"Policy Trace Lab","item":"https://notes.praneeth-suresh-s.workers.dev/projects/policy-trace-lab/"}]}</script>
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Ctext y='14' font-size='14'%3ECS%3C/text%3E%3C/svg%3E" />
     <link rel="alternate" type="application/rss+xml" title="Praneeth Suresh RSS" href="/feed.xml" />
     <link rel="preload" href="/assets/fonts/inter-variable.woff2" as="font" type="font/woff2" crossorigin />
     <script>try{const t=localStorage.getItem("notes-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
     <link rel="stylesheet" href="/assets/site.css" />
-    <script>
-      window.MathJax = {
-        loader: {
-          paths: { mathjax: "/assets/vendor/mathjax" }
-        },
-        tex: {
-          inlineMath: [["\\(", "\\)"]],
-          displayMath: [["\\[", "\\]"]]
-        },
-        svg: { fontCache: "global" }
-      };
-    </script>
-    <script defer src="/assets/vendor/mathjax/tex-svg-full.js"></script>
   </head>
-  <body class="blog-page blog-post-page" data-analytics-event="page_view">
+  <body class="project-detail-page" data-analytics-event="page_view">
     <a class="skip-link" href="#main-content">Skip to content</a>
     <div class="layout">
       <header class="site-header">
       <div class="site-header-primary">
         <a class="brand-link" href="/" aria-label="Praneeth Suresh home">Praneeth Suresh</a>
-        <nav class="site-links site-links-desktop" aria-label="Primary navigation"><a href="/notes/">Notes</a><a href="/projects/">Projects</a><a href="/blog/" aria-current="page">Writing</a><a href="/about/">About</a></nav>
+        <nav class="site-links site-links-desktop" aria-label="Primary navigation"><a href="/notes/">Notes</a><a href="/projects/" aria-current="page">Projects</a><a href="/blog/">Writing</a><a href="/about/">About</a></nav>
         <a class="site-search-link" href="/notes/#search" aria-label="Search (Control K or Command K)" aria-haspopup="dialog" data-search-open><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg><span>Search</span><kbd aria-hidden="true">⌘K</kbd></a>
         <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Dark mode" title="Switch light or dark mode" hidden><svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.5 15.2A8.5 8.5 0 0 1 8.8 3.5a8.5 8.5 0 1 0 11.7 11.7Z"/></svg></button>
         <details class="mobile-menu">
           <summary>Menu</summary>
-          <nav aria-label="Mobile navigation"><a href="/notes/">Notes</a><a href="/projects/">Projects</a><a href="/blog/" aria-current="page">Writing</a><a href="/about/">About</a></nav>
+          <nav aria-label="Mobile navigation"><a href="/notes/">Notes</a><a href="/projects/" aria-current="page">Projects</a><a href="/blog/">Writing</a><a href="/about/">About</a></nav>
         </details>
       </div>
     </header>
       <main id="main-content" tabindex="-1">
-      
-    <div class="blog-reading-panel">
-      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/blog/">Writing</a></li><li aria-current="page">NP-Completeness: Formal Definition, Proof Sketches, and Reductions</li></ol></nav>
-      <header class="blog-post-header">
-        <p class="blog-post-kicker"><a href="/blog/#topic-algorithms-archive">Algorithms Archive</a></p>
-        <h1>NP-Completeness: Formal Definition, Proof Sketches, and Reductions</h1>
-        <dl class="post-properties">
-          <div><dt>Published</dt><dd><time datetime="2026-06-19">2026-06-19</time></dd></div>
-          
-        </dl>
-        <div class="blog-post-meta-actions">
-          <div class="topic-labels blog-topic-links" aria-label="Post topics"><a class="topic-label topic-label-default" href="/blog/?topic=algorithms#blog-posts">algorithms</a><a class="topic-label topic-label-default" href="/blog/?topic=complexity#blog-posts">complexity</a><a class="topic-label topic-label-default" href="/blog/?topic=proofs#blog-posts">proofs</a></div>
-          <button class="blog-share-button" type="button" data-share-url="https://notes.praneeth-suresh-s.workers.dev/blog/np-completeness-formal-definition-proof-sketches-and-reductions/" data-analytics-event="copy_share_link_click">Copy link</button>
-          <span class="copy-status" aria-live="polite" data-share-status></span>
-        </div>
-      </header>
-      <article class="blog-article"><p>There is a moment in algorithm design where the problem stops feeling like an implementation challenge and starts looking like a warning sign. You try dynamic programming. You try graph modeling. You try a greedy invariant. Every route seems to move the difficulty somewhere else instead of removing it.</p>
-<p>NP-completeness is the language for that moment. It does not prove that your problem is impossible to solve quickly. It does something more precise and more useful: it says that a polynomial-time algorithm for this problem would also give polynomial-time algorithms for every problem whose solutions can be checked efficiently.</p>
-<h2 id="in-this-post" data-source-heading-level="2">In this post</h2>
-<ul>
-<li>We will define P, NP, NP-hard, and NP-complete in the decision-problem model.</li>
-<li>We will separate verification from search, because that is the whole tension behind P vs NP.</li>
-<li>We will use reductions as the proof mechanism.</li>
-<li>We will sketch why Cook&#39;s SAT result and Karp&#39;s reductions changed algorithm design.</li>
-<li>We will connect the idea back to the Algorithms pillar and practical design choices.</li>
-</ul>
-<h2 id="the-question" data-source-heading-level="2">The question</h2>
-<p>Suppose a problem gives you a proposed solution and asks: &quot;Can you check this quickly?&quot;</p>
-<p>For many problems, the answer is yes. If someone hands you a Hamiltonian cycle, a satisfying assignment, a clique, or a traveling-salesperson tour under a stated budget, checking the certificate is straightforward. The harder question is whether you can find the certificate quickly from scratch.</p>
-<p>The Clay Mathematics Institute frames P vs NP around exactly this gap: if a solution is easy to check, must it also be easy to find? That is not just a philosophical question. It decides whether a huge class of search, scheduling, routing, allocation, and verification problems have efficient exact algorithms.</p>
-<h2 id="intuition" data-source-heading-level="2">Intuition</h2>
-<p>Think of NP as a class of problems with short receipts.</p>
-<p>For a yes-instance, there is some certificate that convinces a verifier in polynomial time. The verifier does not need to know how the certificate was found. It only needs to check it.</p>
-<p>NP-completeness says that some problems are universal bottlenecks for this entire class. If you can solve one NP-complete problem in polynomial time, you can solve every problem in NP in polynomial time by translating instances into that problem and translating the answer back.</p>
-<p>That translation is the reduction.</p>
-<h2 id="formal-statement" data-source-heading-level="2">Formal statement</h2>
-<p>Work with decision problems, so each input has answer yes or no.</p>
-<ul>
-<li>P is the class of decision problems solvable in polynomial time by a deterministic algorithm.</li>
-<li>NP is the class of decision problems where yes-instances have polynomial-size certificates verifiable in polynomial time.</li>
-<li>A problem A is NP-hard if every problem B in NP can be reduced to A in polynomial time.</li>
-<li>A problem A is NP-complete if A is in NP and A is NP-hard.</li>
-</ul>
-<p>The most common reduction shape here is a polynomial-time many-one reduction. For languages B and A, we write B &lt;=p A when there is a polynomial-time computable function f such that:</p>
-<p>\[
-x \in B \iff f(x) \in A
-\]</p>
-<p>So if A has a polynomial-time solver and B &lt;=p A, then B has a polynomial-time solver: compute f(x), solve A, and return the same yes/no answer.</p>
-<h2 id="model-and-assumptions" data-source-heading-level="2">Model and assumptions</h2>
-<p>This post uses the standard asymptotic model from complexity theory:</p>
-<ul>
-<li>Inputs are finite strings or clean encodings of combinatorial objects.</li>
-<li>&quot;Efficient&quot; means polynomial time in the input length.</li>
-<li>Reductions must be computable in polynomial time.</li>
-<li>We focus on decision versions of problems, because NP-completeness is defined for languages.</li>
-<li>Optimization problems can often be connected to decision versions by asking whether there is a solution with value at most or at least a threshold.</li>
-</ul>
-<p>These assumptions matter. If the reduction is too expensive, it does not transfer efficient solvability. If the problem is not in NP, it may be NP-hard without being NP-complete. If we silently switch from optimization to decision, we must state the threshold version clearly.</p>
-<h2 id="proof-sketch" data-source-heading-level="2">Proof sketch</h2>
-<p>To prove that a new problem A is NP-complete, the proof has two jobs.</p>
-<p>First, show A is in NP. That means describing the certificate and the polynomial-time verifier.</p>
-<p>Second, show A is NP-hard. Pick a known NP-complete problem B and give a polynomial-time reduction B &lt;=p A. The reduction must preserve yes/no answers:</p>
-<p>\[
-B\text{ is yes} \iff A\text{ instance produced by the reduction is yes}
-\]</p>
-<p>The proof usually has three parts:</p>
-<ol>
-<li>Construction: define how an instance x of B becomes an instance f(x) of A.</li>
-<li>Runtime: argue that f is computable in polynomial time.</li>
-<li>Correctness: prove both directions of the iff statement.</li>
-</ol>
-<p>This is why reductions are easy to misuse. A reduction is not just a clever analogy between two problems. It is a transformation with a runtime bound and a bidirectional correctness argument.</p>
-<h2 id="worked-example-shape" data-source-heading-level="2">Worked example shape</h2>
-<p>Imagine you want to prove that a scheduling problem is hard.</p>
-<p>You might start from a known NP-complete problem such as SAT or 3-SAT. Variables and clauses become scheduling gadgets. A truth assignment becomes a choice of schedule components. Clause satisfaction becomes a feasibility constraint.</p>
-<p>The reduction is successful only if:</p>
-<ul>
-<li>every satisfying assignment creates a feasible schedule, and</li>
-<li>every feasible schedule can be decoded into a satisfying assignment.</li>
-</ul>
-<p>The second direction is often where weak proofs fail. It is not enough to show that your construction can represent solutions. You must show that any solution to the constructed instance corresponds to a valid solution of the original instance.</p>
-<h2 id="why-cook-and-karp-mattered" data-source-heading-level="2">Why Cook and Karp mattered</h2>
-<p>Stephen Cook&#39;s 1971 theorem gave the first central NP-completeness result by showing that satisfiability sits at the core of efficient verification. Richard Karp&#39;s 1972 paper then showed that many natural combinatorial problems are tied together by polynomial reductions.</p>
-<p>Karp&#39;s result made NP-completeness feel less like an artifact of logic and more like a map of real algorithmic terrain. Covering, matching, packing, routing, assignment, sequencing, and graph problems could now be studied through a shared hardness language.</p>
-<p>That is why NP-completeness changed the daily practice of algorithm design. It gave engineers and researchers a disciplined way to stop searching for the wrong kind of exact polynomial-time algorithm and start asking better questions.</p>
-<h2 id="why-this-matters" data-source-heading-level="2">Why this matters</h2>
-<p>NP-completeness is not a reason to give up. It is a reason to change the target.</p>
-<p>Once you have credible hardness evidence, you can ask:</p>
-<ul>
-<li>Are real inputs small enough for exponential search with pruning?</li>
-<li>Is there a special case with extra structure?</li>
-<li>Is approximation good enough?</li>
-<li>Is randomization useful?</li>
-<li>Can parameterized complexity isolate the true source of difficulty?</li>
-<li>Should the product surface uncertainty instead of pretending the exact optimum is cheap?</li>
-</ul>
-<p>This is the practical value of theory. A hardness proof does not ship a feature, but it can prevent months of chasing a fantasy algorithm.</p>
-<h2 id="internal-trail" data-source-heading-level="2">Internal trail</h2>
-<ul>
-<li>Start with the <a href="/topics/algorithms/">Algorithms pillar</a>.</li>
-<li>Read <a href="/topics/algorithms/the-traveling-salesperson-problem-tsp/">The Traveling Salesperson Problem</a> for a concrete optimization problem with a decision version.</li>
-<li>Read <a href="/topics/algorithms/savitchs-algorithm/">Savitch&#39;s Algorithm</a> for another view of complexity classes and resource bounds.</li>
-<li>Use the <a href="/about/#research">research questions and source list</a> for the broader source trail behind future theoretical-CS posts.</li>
-</ul>
-<h2 id="further-reading" data-source-heading-level="2">Further reading</h2>
-<ul>
-<li>Stephen Cook, <a href="https://doi.org/10.1145/800157.805047">The Complexity of Theorem-Proving Procedures</a>.</li>
-<li>Richard Karp, <a href="https://doi.org/10.1007/978-1-4684-2001-2_9">Reducibility among Combinatorial Problems</a>.</li>
-<li>Clay Mathematics Institute, <a href="https://www.claymath.org/millennium/p-vs-np/">P vs NP</a>.</li>
-<li>Thomas H. Cormen, Charles E. Leiserson, Ronald L. Rivest, and Clifford Stein, <a href="https://mitpress.mit.edu/9780262046305/introduction-to-algorithms/">Introduction to Algorithms</a>.</li>
-</ul>
-<h2 id="reusable-artifact" data-source-heading-level="2">Reusable artifact</h2>
-<ul>
-<li>Download the <a href="/artifacts/np-completeness-reduction-template.tex">NP-completeness reduction proof template</a> as a small LaTeX scaffold for checking the construction, runtime, and both correctness directions in a reduction proof.</li>
-</ul>
-<h2 id="questions-readers-usually-ask" data-source-heading-level="2">Questions readers usually ask</h2>
-<h3 id="does-np-complete-mean-impossible-to-solve-quickly" data-source-heading-level="3">Does NP-complete mean impossible to solve quickly?</h3>
-<p>No. NP-complete means that a polynomial-time exact algorithm for this problem would imply polynomial-time algorithms for every problem in NP. It is strong evidence to change the design target, not a proof that every useful instance is hopeless.</p>
-<h3 id="why-do-np-completeness-proofs-use-decision-problems" data-source-heading-level="3">Why do NP-completeness proofs use decision problems?</h3>
-<p>The definitions of P, NP, and NP-completeness are stated for languages with yes/no answers. Optimization problems usually enter the framework through threshold versions, such as asking whether there is a tour with cost at most K.</p>
-<h3 id="what-is-the-most-common-weak-point-in-a-reduction-proof" data-source-heading-level="3">What is the most common weak point in a reduction proof?</h3>
-<p>The reverse direction. It is not enough to show that a satisfying source solution creates a target solution. You also need to show that every target solution decodes into a valid source solution.</p>
-<h2 id="next-questions" data-source-heading-level="2">Next questions</h2>
-<ul>
-<li>What does a reduction proof look like when every gadget has to be drawn explicitly?</li>
-<li>When does an approximation algorithm give a useful guarantee for an NP-hard optimization problem?</li>
-<li>Which special cases of a hard problem explain why production inputs are still tractable?</li>
-</ul>
-<h2 id="corrections-and-clarifications" data-source-heading-level="2">Corrections and clarifications</h2>
-<p>If a technical claim in this essay needs correction, it will be logged on the public <a href="/errata/">Errata</a> page with the affected claim, correction, and date.</p>
-</article>
-      <p class="blog-correction-note">Corrections and clarifications for this post are tracked through the <a href="/errata/">errata page</a>.</p>
-      <nav class="blog-post-nav" aria-label="Writing by date"><a href="/blog/forecasting-the-limit-order-book/"><span>Newer</span><br>Forecasting the Limit Order Book</a><a href="/blog/approaching-the-frontiers/"><span>Older</span><br>Approaching the Frontiers</a></nav>
-      <a class="blog-back" href="/blog/">&larr; All writing</a>
-    </div>
-    <script>
-      (() => {
-        const button = document.querySelector("[data-share-url]");
-        if (!button) {
-          return;
-        }
-        const status = document.querySelector("[data-share-status]");
-        button.addEventListener("click", async () => {
-          const shareUrl = button.dataset.shareUrl || window.location.href;
-          try {
-            if (!navigator.clipboard || !navigator.clipboard.writeText) throw new Error("Clipboard unavailable");
-            await navigator.clipboard.writeText(shareUrl);
-            status.textContent = "Link copied.";
-          } catch (error) {
-            status.textContent = "Copy failed. Copy the address from your browser.";
-          }
-        });
-      })();
-    </script>
-  
+      <nav class="breadcrumb" aria-label="Breadcrumb"><ol><li><a href="/projects/">Projects</a></li><li aria-current="page">Policy Trace Lab</li></ol></nav><article class="project-page"><header class="project-header"><h1 id="project-title">Policy Trace Lab</h1><p class="page-intro">A workbench that checks whether a new robot policy is worse than the old one, and opens the replay at the timestep where it went wrong.</p><dl class="project-facts"><div><dt>Status</dt><dd>active · robot learning</dd></div><div><dt>Role</dt><dd>I built Policy Trace Lab on a research codebase for guided robot policies that I share with collaborators. Puming (Oscar) Jiang and mywang44 wrote the original Push-T and Robomimic policy code.</dd></div><div><dt>Stack</dt><dd>robot-learning, diffusion-policy, evaluation, python</dd></div><div><dt>Repository</dt><dd><a href="https://github.com/Praneeth-Suresh/robot-policy" data-analytics-event="outbound_github_click">Source code</a></dd></div><div><dt>Dates</dt><dd><time datetime="2026-11-28">Updated 2026-11-28</time></dd></div></dl></header><section class="project-section"><h2>Problem</h2><p>Robot policy results often come from a few rollouts, different start states, and a success rule chosen after the fact. That makes it hard to tell whether a change to a policy made it better or worse, and where it failed.</p></section><section class="project-section"><h2>What I built</h2><p>The lab checks demonstration data for problems such as NaN values, shape mismatches, and time running backwards. It then runs a baseline and a candidate policy from the same start states and seeds, compares them pair by pair, and applies a pass/fail rule that was committed before the run. The HTML report opens at the first timestep where the candidate breaks the rule, with both rollouts side by side.</p></section><section class="project-section"><h2>Evidence</h2><figure class="project-artifact">
+  <div class="code-block"><div class="code-block-header"><span class="code-language">Output</span><button class="copy-action" type="button" data-copy-code>Copy</button><span class="visually-hidden" aria-live="polite" data-copy-status></span></div><pre tabindex="0" role="region" aria-label="Project evidence"><code>$ gsp lab gate out/real/compare/compare.json --gate lab/gates/pusht_v1.json --out out/real/gate
+Policy Trace Lab gate: REGRESSION (exit 1)
+FAIL success_not_worse: candidate=0.00 baseline=0.40 delta=-0.40 threshold=-0.10 fraction of completed pairs
+FAIL separation_proxy: candidate=4.11 baseline=7.91 delta=-3.80 threshold=30.72 px
+failing rules: success_not_worse, separation_proxy
+first violation: static seed 0 step 3 t=0.30</code></pre></div>
+  <figcaption>Real CPU run from the repository README: Diffusion Policy on Push-T with guidance on (baseline) and off (candidate), seeds 0 to 4. The rule was declared before the run. The verdict says nothing about which method is better in general.</figcaption>
+</figure></section><section class="project-section"><h2>One hard decision</h2><p>Every stage reads and writes one versioned episode-trace format, and each simulator plugs in as a separate task pack checked by a conformance kit. Data checks, comparisons, and replay therefore agree on what an episode is, and a new simulator needs no change to the core.</p></section><section class="project-section"><h2>Where it stands</h2><p>The lab runs five registered Push-T policies (diffusion, flow matching, and three streaming-policy variants), and an offline demo reproduces a seeded regression on a laptop CPU with no downloads.</p></section><section class="project-section"><h2>Limits</h2><p>Only Push-T runs through the lab today; Robomimic is available only through the research scripts. The real run above has five seeds per variant, which is too few for a benchmark claim, and the separation check uses a distance proxy rather than detected contact.</p></section></article><nav class="project-others" aria-labelledby="project-others-title"><h2 id="project-others-title">Other projects</h2><ul class="plain-list"><li><a href="/projects/frag-tax/">frag-tax</a> — A measurement of how much GPU memory PyTorch&#39;s caching allocator loses to fragmentation, and how much a better allocator could save.</li><li><a href="/projects/beryl/">Beryl</a> — An installable set of repository files and scripts that tell coding agents how to work in a project and check that some of those rules were actually followed.</li><li><a href="/projects/notes/">Notes — this site</a> — The site you are reading: a static build that turns my Notion study notes into public, searchable pages while keeping math, code, and nested pages intact.</li><li><a href="/projects/siap/">SIAP</a> — Structure and Interpretation of Agentic Patterns: a book in progress that teaches agent systems by building interpreters for reasoning and tool-use loops.</li><li><a href="/projects/ai-society-corpus/">AI Society Corpus</a> — An interactive knowledge graph for NUS AI Society that links AI/ML study topics by prerequisites, shared tags, and backlinks.</li></ul></nav>
       </main>
       
       <footer class="site-footer" aria-label="Site footer">

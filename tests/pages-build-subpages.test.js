@@ -342,10 +342,6 @@ test("builds child_page routes and makes subpages searchable", async () => {
                   label: "George Cybenko, Approximation by Superpositions of a Sigmoidal Function",
                   href: "https://doi.org/10.1007/BF02551274",
                 },
-                {
-                  label: "Essay: The mental models of deep learning",
-                  href: "/blog/tracing-the-mental-models-of-deep-learning-lessons-from-foundational-papers/",
-                },
               ],
             },
             {
