@@ -3,8 +3,8 @@
   "description": "Per-route sitemap dates. A route's date changes only when the fingerprint of its authoritative content changes. Maintained by scripts/update-route-dates.js; the build fails if this file is stale.",
   "routes": {
     "/": {
-      "fingerprint": "f1ec321e419446fb557063f6aa8768a1",
-      "lastModified": "2026-12-04"
+      "fingerprint": "63fa65d66f7e6d4353785ebe92034bfe",
+      "lastModified": "2026-12-13"
     },
     "/about/": {
       "fingerprint": "4aa102522bdbf0c113daf605f99854ea",
@@ -15,8 +15,12 @@
       "lastModified": "2026-12-04"
     },
     "/blog/": {
-      "fingerprint": "31b3031e730b4270fb13e38ffc503303",
-      "lastModified": "2026-12-04"
+      "fingerprint": "e5d1fb48c0599f3ec3439036d44f0fac",
+      "lastModified": "2026-12-13"
+    },
+    "/blog/a-panorama/": {
+      "fingerprint": "1e359438e37f777cd5c664be6e2e9c81",
+      "lastModified": "2026-12-13"
     },
     "/blog/approaching-the-frontiers/": {
       "fingerprint": "a52ee7994e349ba0397d79c5cf3aecd3",

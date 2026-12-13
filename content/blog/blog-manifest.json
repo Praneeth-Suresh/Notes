@@ -1,8 +1,27 @@
 {
   "sections": [
     {
+      "title": "Musing on Embodied AI",
+      "subtitle": "Robotics research",
+      "posts": [
+        {
+          "slug": "a-panorama",
+          "title": "A panorama",
+          "description": "A panorama of the problems and approaches shaping modern robotics research.",
+          "tags": [
+            "robotics",
+            "embodied AI",
+            "AI research"
+          ],
+          "chapter": 1,
+          "publishedAt": "2026-12-13",
+          "markdownFile": "posts/a-panorama.md"
+        }
+      ]
+    },
+    {
       "title": "AI Research Deep Dives",
-      "subtitle": "Paper-backed essays",
+      "subtitle": "Essays that follow my thoughts",
       "posts": [
         {
           "slug": "tracing-the-mental-models-of-deep-learning-lessons-from-foundational-papers",
