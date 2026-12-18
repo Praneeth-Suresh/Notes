@@ -16,6 +16,19 @@
           "chapter": 1,
           "publishedAt": "2026-12-13",
           "markdownFile": "posts/a-panorama.md"
+        },
+        {
+          "slug": "what-are-we-lacking",
+          "title": "What are we lacking?",
+          "description": "Exploring open problems in robotics, from selective classification and test-time adaptation to multi-level planning.",
+          "tags": [
+            "robotics",
+            "embodied AI",
+            "AI research"
+          ],
+          "chapter": 2,
+          "publishedAt": "2026-12-18",
+          "markdownFile": "posts/what-are-we-lacking.md"
         }
       ]
     },

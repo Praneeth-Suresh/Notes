@@ -361,7 +361,6 @@ mjx-assistive-mml { max-width: 100%; right: 0; overflow: hidden; }
 .blog-post-link:focus-visible { outline-offset: -2px; }
 .blog-post-chapter { color: var(--accent); font: 500 var(--t-small)/1.5 var(--font-mono); text-align: right; }
 .blog-post-title { display: block; font-weight: 600; }
-.blog-post-description { display: block; margin-top: .125rem; color: var(--ink-2); font-size: var(--t-small); }
 .blog-post-link time, .blog-post-tags, .blog-post-section, .blog-post-dates, .blog-acknowledgements, .blog-correction-note { color: var(--ink-2); font-size: var(--t-small); }
 .blog-post-link time { font-family: var(--font-mono); font-size: var(--t-caption); white-space: nowrap; }
 

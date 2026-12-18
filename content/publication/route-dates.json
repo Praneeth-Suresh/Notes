@@ -3,8 +3,8 @@
   "description": "Per-route sitemap dates. A route's date changes only when the fingerprint of its authoritative content changes. Maintained by scripts/update-route-dates.js; the build fails if this file is stale.",
   "routes": {
     "/": {
-      "fingerprint": "63fa65d66f7e6d4353785ebe92034bfe",
-      "lastModified": "2026-12-13"
+      "fingerprint": "cfd890eb3ed0b3664707c2aa1003b2ee",
+      "lastModified": "2026-12-18"
     },
     "/about/": {
       "fingerprint": "4aa102522bdbf0c113daf605f99854ea",
@@ -15,8 +15,8 @@
       "lastModified": "2026-12-04"
     },
     "/blog/": {
-      "fingerprint": "e5d1fb48c0599f3ec3439036d44f0fac",
-      "lastModified": "2026-12-13"
+      "fingerprint": "ebcb14fab2a69d8238a81d5cd98ca50c",
+      "lastModified": "2026-12-18"
     },
     "/blog/a-panorama/": {
       "fingerprint": "1e359438e37f777cd5c664be6e2e9c81",
@@ -65,6 +65,10 @@
     "/blog/unic-launching-off/": {
       "fingerprint": "510588d86c286e93afab1c11fcbbb6d5",
       "lastModified": "2026-12-04"
+    },
+    "/blog/what-are-we-lacking/": {
+      "fingerprint": "a79145b8dafbdbcad7f623733e7329e1",
+      "lastModified": "2026-12-18"
     },
     "/blog/what-exactly-are-we-doing/": {
       "fingerprint": "3f9d34c277e771b8bd65b4d42ea98652",

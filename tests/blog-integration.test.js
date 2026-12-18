@@ -109,7 +109,7 @@ test("renderBlogIndexPage produces valid HTML with sections and posts", () => {
         title: "Dev Memoir",
         subtitle: "my blog",
         posts: [
-          { slug: "ch1", title: "Chapter 1", tags: ["project story"], chapter: 1, markdownFile: "posts/ch1.md" },
+          { slug: "ch1", title: "Chapter 1", description: "A searchable post summary", tags: ["project story"], chapter: 1, markdownFile: "posts/ch1.md" },
           { slug: "ch2", title: "Chapter 2", chapter: 2, markdownFile: "posts/ch2.md" },
         ],
       },
@@ -137,6 +137,10 @@ test("renderBlogIndexPage produces valid HTML with sections and posts", () => {
   assert.ok(html.includes("Search writing"));
   assert.ok(html.includes("project story"));
   assert.ok(html.includes('data-blog-search='));
+  assert.match(html, /data-blog-search="[^"]*a searchable post summary/u);
+  const postLink = html.match(/<a class="blog-post-link" href="\/blog\/ch1\/">[\s\S]*?<\/a>/u)?.[0];
+  assert.ok(postLink, "the post appears in the archive");
+  assert.ok(!postLink.includes("A searchable post summary"), "descriptions are not displayed in post rows");
   assert.ok(!html.includes('aria-label="Tags for Chapter 1"'));
   assert.ok(!html.includes('class="topic-labels"'));
   assert.ok(html.includes('new URLSearchParams(window.location.search).get("topic")'));
